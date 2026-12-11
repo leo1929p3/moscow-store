@@ -1,0 +1,587 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AL-NOOR PERFUMES — Alta Perfumería Árabe en Argentina</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D4AF37',
+        'on-primary': '#0F0F0F',
+        'primary-hover': '#E9C349',
+        'primary-muted': '#AF8D11',
+        'surface': '#0F0F0F',
+        'on-surface': '#F5F5F5',
+        'surface-container': '#1A1A1A',
+        'on-surface-container': '#F5F5F5',
+        'surface-container-low': '#000000',
+        'on-surface-container-low': '#F5F5F5',
+        'surface-container-high': '#241A00',
+        'on-surface-container-high': '#F5F5F5',
+        'on-surface-muted': '#ADABAA',
+        'outline': '#544519',
+        'outline-subtle': '#3C2F05',
+        'outline-gold': '#D4AF37',
+        'whatsapp': '#25D366',
+        'on-whatsapp': '#0F0F0F',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.75px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col bg-surface text-on-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Barra de navegación superior (Navbar) -->
+    <header class="sticky top-0 z-40 bg-surface/95 border-b border-outline-subtle">
+      <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-gutter-sm shrink-0">
+          <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">diamond</span>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-primary tracking-widest uppercase">moscow store</span>
+        </a>
+
+        <!-- Enlaces centrales (Desktop) -->
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#catalogo" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change">Catálogo</a>
+          <a href="#familias" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change">Marcas</a>
+          <a href="#decants" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change">Decants</a>
+          <a href="#contacto" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change">Contacto</a>
+        </nav>
+
+        <!-- Carrito y Menú Móvil -->
+        <div class="flex items-center gap-gutter-sm">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" id="cart-btn" aria-label="Ver pedido actual" class="relative inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container text-primary border border-outline-subtle transition-colors duration-state-change ease-state-change hover:border-outline-gold hover:bg-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-outline-gold">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" aria-hidden="true" id="cart-count" class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-primary text-on-primary">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">0</span>
+            </span>
+          </button>
+
+          <button type="button" id="mobile-menu-btn" aria-label="Abrir menú de navegación" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded bg-surface-container text-on-surface border border-outline-subtle hover:border-outline-gold">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Menú Móvil Desplegable -->
+      <nav id="mobile-menu" aria-label="Navegación móvil" class="hidden md:hidden border-t border-outline-subtle bg-surface px-page-margin py-gutter-md">
+        <div class="flex flex-col gap-gutter-md">
+          <a href="#catalogo" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-primary py-1">Catálogo</a>
+          <a href="#familias" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-primary py-1">Marcas</a>
+          <a href="#decants" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-primary py-1">Decants</a>
+          <a href="#contacto" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-primary py-1">Contacto</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <!-- Sección Principal (Hero Section) -->
+      <section class="relative overflow-hidden bg-surface-container-low border-b border-outline-subtle">
+        <div class="absolute inset-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB84MxeUtpj300MssdFG1mFezYNjUSDEq3yMdDY0wr02itspmngE0pEEEw206rOi8mcxFkA3ANYZIkcKntjr3Zb6LJeq6yUSLybuJP9aFJQk0q3JMtuw73BU0KHaEHDdlrZULR112_-5xOCf8MmfafxOuYj0eQdFLnRDsYKSS2uYNxBA810905Sq6iWl9nTskOorPPhFAdQq07xI85EEmQ24oLMNHp8OX2-22nN5Eqh03vAYpM" alt="Frasco de perfume árabe de lujo rodeado de humo dorado y especias" class="w-full h-full object-cover object-center">
+          <div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/85 to-surface/30"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-page-margin py-section md:py-28">
+          <div class="max-w-2xl flex flex-col gap-gutter-lg">
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+              El Arte de la Perfumería Árabe
+            </h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface/90 text-pretty max-w-prose">
+              Fragancias intensas, originales y de larga duración. Envíos a todo el país.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <a href="#catalogo" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary font-label px-gutter-lg py-3.5 rounded transition-colors duration-state-change ease-state-change hover:bg-primary-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-outline-gold">
+                <span data-design-text-token="label-lg" class="text-label-lg uppercase">Ver Catálogo</span>
+              </a>
+
+              <a href="https://wa.me/5491100000000?text=Hola%20Al-Noor%20Perfumes%2C%20quisiera%20consultar%20por%20fragancias%20disponibles." target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-surface/70 text-primary border border-outline-gold font-label px-gutter-lg py-3.5 rounded transition-colors duration-state-change ease-state-change hover:bg-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-outline-gold">
+                <span data-design-text-token="label-lg" class="text-label-lg uppercase">Consultar por WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Barra de confianza (Beneficios) -->
+      <section aria-label="Beneficios de compra" class="bg-surface-container border-b border-outline-subtle">
+        <div class="max-w-7xl mx-auto px-page-margin py-gutter-xl">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-12 h-12 rounded-full bg-surface border border-outline-subtle flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-primary text-[24px]" aria-hidden="true">verified</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">100% Originales Importados</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Sellados de origen con batch code verificable</span>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-12 h-12 rounded-full bg-surface border border-outline-subtle flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-primary text-[24px]" aria-hidden="true">schedule</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Fijación Extrema +12hs</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Alta concentración en aceites esenciales árabes</span>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-12 h-12 rounded-full bg-surface border border-outline-subtle flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-primary text-[24px]" aria-hidden="true">local_shipping</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Envíos a todo el país / Cuotas sin interés</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Despacho en 24hs a toda Argentina</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Catálogo de Destacados (Grid de productos) -->
+      <section id="catalogo" class="max-w-7xl mx-auto px-page-margin py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              Más Vendidos
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted max-w-prose">
+              Las joyas olfativas más elegidas de Emiratos Árabes, disponibles para entrega inmediata.
+            </p>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">
+            Stock permanente en Argentina
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Producto 1: Khamrah -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-subtle hover:border-outline-gold rounded overflow-hidden flex flex-col h-full transition-colors duration-state-change ease-state-change group">
+            <div class="aspect-[3/4] w-full overflow-hidden bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDRppyjAs0XUwRhELZpLsgUBt3cPjGEDgvgEWv-C_cRZUTMb392XMrFiQaXACLsN-iAM1ohEgK9kbY2d9OZUyvms-ovJ5ozpFxIQ3GrYF7oL1MOn5F0FkOZLbBZLdzPlMb1dCs8Qj5yf2cMzZ5dIr8hyNJj5ystTRrrSeN3qem9tQJ43JlHQZV8A19V5EbG0ge0bNm85Ux5G4Wrbv0dY2HR4giQnbCHab0DlrihBgPQiRvD3NLl-8ov" alt="Perfume Lattafa Khamrah Eau de Parfum 100ml" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+            </div>
+            <div class="p-gutter-md flex flex-col flex-1 justify-between gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Lattafa</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface-container">Khamrah</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Vainilla, Canela, Dátiles</p>
+              </header>
+              <footer class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-subtle">
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container tabular-nums">$85.000</span>
+                <a href="https://wa.me/5491100000000?text=Hola%2C%20quiero%20pedir%20Lattafa%20Khamrah%20(%2485.000)" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm w-full bg-primary text-on-primary font-label px-gutter-md py-2.5 rounded transition-colors duration-state-change ease-state-change hover:bg-primary-hover">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg" class="text-label-lg">Pedir por WhatsApp</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Producto 2: Club de Nuit Intense -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-subtle hover:border-outline-gold rounded overflow-hidden flex flex-col h-full transition-colors duration-state-change ease-state-change group">
+            <div class="aspect-[3/4] w-full overflow-hidden bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA_edab23_CrzF3YpMoqaZ6wa70bXROyUttYRhO3Wg8UlX44OFER2zHe6Nb11P8KHAxCJaLaJCA3CKf6Vg9PllcHeJWQdlXoDMGK6ZXFrhScOnATsCApDLROYgQ6f_ovbgghypKMZavZyMLHgzZAaNBjqzd8RBpr_fu-PaZOTVmX7xfGpOXj7Xw2D8mp0nXC9jUORT3dZU1Wz5waeHe9mDQjUqe1RMv8bjzrIX0OaQ3VOyPlNA" alt="Perfume Armaf Club de Nuit Intense Man 105ml" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+            </div>
+            <div class="p-gutter-md flex flex-col flex-1 justify-between gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Armaf</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface-container">Club de Nuit Intense</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Limón, Grosella Negra, Abedul</p>
+              </header>
+              <footer class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-subtle">
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container tabular-nums">$92.000</span>
+                <a href="https://wa.me/5491100000000?text=Hola%2C%20quiero%20pedir%20Armaf%20Club%20de%20Nuit%20Intense%20(%2492.000)" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm w-full bg-primary text-on-primary font-label px-gutter-md py-2.5 rounded transition-colors duration-state-change ease-state-change hover:bg-primary-hover">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg" class="text-label-lg">Pedir por WhatsApp</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Producto 3: Bade'e Al Oud -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-subtle hover:border-outline-gold rounded overflow-hidden flex flex-col h-full transition-colors duration-state-change ease-state-change group">
+            <div class="aspect-[3/4] w-full overflow-hidden bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCpOc6jVBte6RyN3wu6e0ns_aqFAVC5R5HsHv3lkBdbuMJYtgMQNohVSLlNo7KtRqLh39BAxV9CEfhATK39yDcyhfQxihSWnvpBBN7gs1_IV6TP7SVIXdUv-ThOgMtr5XCNLnteR4Rav1UiXklqPM9hvNM5uyCEreP2ohthU3clXGb5LU3RalvMHJxp0bVL52eHBrEon_tJf2Nr5mLMiW8V2eIYbfqRejaDZ6SBXfu4ocx3-HEbyw" alt="Perfume Lattafa Bade'e Al Oud Oud for Glory 100ml" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+            </div>
+            <div class="p-gutter-md flex flex-col flex-1 justify-between gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Lattafa</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface-container">Bade'e Al Oud</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Azafrán, Oud, Pachulí</p>
+              </header>
+              <footer class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-subtle">
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container tabular-nums">$88.500</span>
+                <a href="https://wa.me/5491100000000?text=Hola%2C%20quiero%20pedir%20Lattafa%20Bade%27e%20Al%20Oud%20(%2488.500)" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm w-full bg-primary text-on-primary font-label px-gutter-md py-2.5 rounded transition-colors duration-state-change ease-state-change hover:bg-primary-hover">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg" class="text-label-lg">Pedir por WhatsApp</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Producto 4: Yara -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-subtle hover:border-outline-gold rounded overflow-hidden flex flex-col h-full transition-colors duration-state-change ease-state-change group">
+            <div class="aspect-[3/4] w-full overflow-hidden bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAMtmYoE8cWW-LueAS6zgUscNUq4g2x-Y9Sc0mR70L5D2ep1pEYJK1qN3fNpfwpykvb_I7Vt9GhDsxOqV_HGcPwCKEe3E2JnKg4_9U3falWVZZP2l0xVaQ_rxgMYcBCcj6hmI8aWgQkLOBR-8Kyvz_KmlViFO06w_PjmeuaUHzR6NWVQiFQl7o63uxJaytbsT661lfSWJq3d9LpHHUvQYcmP-fqzt6LZUATBO8giWTcnl3D6aqb" alt="Perfume Lattafa Yara Eau de Parfum 100ml" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+            </div>
+            <div class="p-gutter-md flex flex-col flex-1 justify-between gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Lattafa</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface-container">Yara</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Orquídea, Vainilla, Almizcle</p>
+              </header>
+              <footer class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-subtle">
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container tabular-nums">$78.000</span>
+                <a href="https://wa.me/5491100000000?text=Hola%2C%20quiero%20pedir%20Lattafa%20Yara%20(%2478.000)" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm w-full bg-primary text-on-primary font-label px-gutter-md py-2.5 rounded transition-colors duration-state-change ease-state-change hover:bg-primary-hover">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg" class="text-label-lg">Pedir por WhatsApp</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Sección de Categorías / Familias Olfativas -->
+      <section id="familias" class="bg-surface-container-low/50 border-y border-outline-subtle">
+        <div class="max-w-7xl mx-auto px-page-margin py-section">
+          <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              Familias Olfativas
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted max-w-prose">
+              Explorá nuestras fragancias de Lattafa, Armaf y Al Haramain según su carácter aromático.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+            <!-- Categoría 1: Dulces & Especiados -->
+            <a href="#catalogo" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group relative block rounded-md overflow-hidden border border-outline-subtle hover:border-outline-gold aspect-[4/3] transition-colors duration-state-change ease-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZ8R1q9mNvsPMmAaprNtU1WT1lJ7NCKwwDMxYnkJQNiQpH7hbjTM3kHGIfqPYtDJQDysAIe8we6mEnfC0qbNNOGm8DF_22HXo82IMsx_DglNTUnwxfxzWHwDK7wDcCm3xewaexskq2gcIyJpp521iZ7rMUemt5oRW4re67FuzmwVWo-EogPCx7pPj8LHxClU1wf0W98nf0bqUZ4pxI0ZTXYMb9ICn5e7e3Y2UMlGvgoM9C" alt="Ingredientes de perfumes dulces y especiados: vainilla, canela, ámbar" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-surface/55 to-transparent flex flex-col justify-end p-gutter-lg">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Dulces &amp; Especiados</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-primary mt-gutter-xs">Ámbar, vainilla, canela y praliné →</p>
+              </div>
+            </a>
+
+            <!-- Categoría 2: Amaderados & Oud -->
+            <a href="#catalogo" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group relative block rounded-md overflow-hidden border border-outline-subtle hover:border-outline-gold aspect-[4/3] transition-colors duration-state-change ease-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBmK06UYjilF3lM635Vt6CuGXvXWpc3rsxtCHcR0h25JwT3ZDzI8KmKeaD6KGmxLj-SFbHmBbPfR2r15qsfkkzavhG2tKoyyhr2HUrwuR1zP5cITwSp1oqSOKRucbi6Gs0K33UoylhmLm8N_A_zAnxvobl9PUHIJL4eN_kKaKat8XoCyjM4dcswg3GdXyx471DRF2hCqPk7dlhg3hjLg01aFPWEG4uWowDx5wjeeOhj40csjGUCRcEX" alt="Madera de oud, incienso y especias oscuras" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-surface/55 to-transparent flex flex-col justify-end p-gutter-lg">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Amaderados &amp; Oud</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-primary mt-gutter-xs">Agarwood, sándalo, cuero y humo →</p>
+              </div>
+            </a>
+
+            <!-- Categoría 3: Frescos & Cítricos -->
+            <a href="#catalogo" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group relative block rounded-md overflow-hidden border border-outline-subtle hover:border-outline-gold aspect-[4/3] transition-colors duration-state-change ease-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCCv66JoEArSXC8QcLsL7X9NbEPMugVtXTPveKC-PYfueo1EfT3mlabrTngXl-v8d4Ug4kafXbjPzcQCmLXYNEudtfDtdHy-3UlZFO3nX81hCNy4I-pKCaZFUcS86DcPlAPxIqetl6DUP-01VrXwzvZgQ3-UPavu5UBo1vnN29395VisyezDg2Nx3KuWPXNha3tS-prPi1rN2n_piPFlP7dLjUkFISHlDvpGIOdVep1Mw3tRE8" alt="Bergamota fresca, hojas de neroli y gotas de agua sobre piedra oscura" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-surface/55 to-transparent flex flex-col justify-end p-gutter-lg">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Frescos &amp; Cítricos</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-primary mt-gutter-xs">Bergamota, neroli y notas marinas →</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección sobre Decants (Muestras) -->
+      <section id="decants" class="max-w-7xl mx-auto px-page-margin py-section">
+        <div class="flex flex-col gap-gutter-xl">
+          <div class="bg-surface-container border border-outline-subtle rounded-md overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-center">
+            <div class="lg:col-span-7 p-gutter-xl md:p-12 flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">
+                  Experiencia Exclusiva
+                </span>
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+                  Decants y Muestras de 5ml y 10ml
+                </h2>
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-muted text-pretty max-w-prose">
+                  Descubrí cómo evoluciona cada perfume árabe en tu piel antes de elegir el frasco sellado de 100ml. Preparamos atomizadores de vidrio de 5ml (~70 atomizaciones) y 10ml (~140 atomizaciones) extraídos directamente de botellas originales.
+                </p>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-md">
+                <a href="#lista-decants" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary font-label px-gutter-lg py-3 rounded transition-colors duration-state-change ease-state-change hover:bg-primary-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-outline-gold">
+                  <span data-design-text-token="label-lg" class="text-label-lg uppercase">Ver Decants</span>
+                </a>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">
+                  Atomizadores de vidrio con válvula dorada
+                </span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 h-full min-h-64">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0WucsBDRhdKDtBS50zwZTsgcuer4G3L6_gxOYDnPmO1Yz9l-M2-kft4B9on984D8Akin5PvZi590VmAAE7kxjwImecWQQ1D5O9oXJC3OGlmW4lCuhlLQRaryHVsFWSVFBFldu0TrhBJCTHkCWkDSgaLROd0yil0LWMZHh4IWjueth8kZc2SS21pYIaiDBp0qUFAzkSQLogm-pPwIqmbll986PXI8Wun4w71xBNn_0XedADOs9i12z" alt="Muestras decants de 5ml y 10ml con atomizador dorado junto a frasco original" class="w-full h-full object-cover">
+            </div>
+          </div>
+
+          <!-- Grid de Muestras 5ml y 10ml -->
+          <div id="lista-decants" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Decant 1: Khamrah -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-subtle hover:border-outline-gold rounded p-gutter-md flex flex-col justify-between gap-gutter-md transition-colors duration-state-change ease-state-change">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Lattafa</span>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface-container">Khamrah Decant</h3>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary border border-outline-gold rounded px-2 py-0.5 shrink-0">5ml / 10ml</span>
+              </header>
+
+              <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-outline-subtle">
+                <div class="bg-surface border border-outline-subtle rounded p-gutter-sm flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">5 ml</span>
+                  <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface tabular-nums">$14.500</span>
+                </div>
+                <div class="bg-surface border border-outline-subtle rounded p-gutter-sm flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">10 ml</span>
+                  <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface tabular-nums">$26.000</span>
+                </div>
+              </div>
+
+              <footer class="pt-gutter-xs">
+                <a href="https://wa.me/5491100000000?text=Hola%2C%20quiero%20pedir%20un%20Decant%20de%20Lattafa%20Khamrah%20(5ml%20o%2010ml)." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm w-full bg-primary text-on-primary font-label px-gutter-md py-2.5 rounded transition-colors duration-state-change ease-state-change hover:bg-primary-hover">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg" class="text-label-lg">Pedir Decant</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Decant 2: Club de Nuit Intense -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-subtle hover:border-outline-gold rounded p-gutter-md flex flex-col justify-between gap-gutter-md transition-colors duration-state-change ease-state-change">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Armaf</span>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface-container">Club de Nuit Decant</h3>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary border border-outline-gold rounded px-2 py-0.5 shrink-0">5ml / 10ml</span>
+              </header>
+
+              <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-outline-subtle">
+                <div class="bg-surface border border-outline-subtle rounded p-gutter-sm flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">5 ml</span>
+                  <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface tabular-nums">$15.500</span>
+                </div>
+                <div class="bg-surface border border-outline-subtle rounded p-gutter-sm flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">10 ml</span>
+                  <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface tabular-nums">$28.000</span>
+                </div>
+              </div>
+
+              <footer class="pt-gutter-xs">
+                <a href="https://wa.me/5491100000000?text=Hola%2C%20quiero%20pedir%20un%20Decant%20de%20Armaf%20Club%20de%20Nuit%20Intense%20(5ml%20o%2010ml)." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm w-full bg-primary text-on-primary font-label px-gutter-md py-2.5 rounded transition-colors duration-state-change ease-state-change hover:bg-primary-hover">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg" class="text-label-lg">Pedir Decant</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Decant 3: Bade'e Al Oud -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-subtle hover:border-outline-gold rounded p-gutter-md flex flex-col justify-between gap-gutter-md transition-colors duration-state-change ease-state-change">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Lattafa</span>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface-container">Bade'e Al Oud Decant</h3>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary border border-outline-gold rounded px-2 py-0.5 shrink-0">5ml / 10ml</span>
+              </header>
+
+              <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-outline-subtle">
+                <div class="bg-surface border border-outline-subtle rounded p-gutter-sm flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">5 ml</span>
+                  <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface tabular-nums">$15.000</span>
+                </div>
+                <div class="bg-surface border border-outline-subtle rounded p-gutter-sm flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">10 ml</span>
+                  <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface tabular-nums">$27.000</span>
+                </div>
+              </div>
+
+              <footer class="pt-gutter-xs">
+                <a href="https://wa.me/5491100000000?text=Hola%2C%20quiero%20pedir%20un%20Decant%20de%20Lattafa%20Bade%27e%20Al%20Oud%20(5ml%20o%2010ml)." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm w-full bg-primary text-on-primary font-label px-gutter-md py-2.5 rounded transition-colors duration-state-change ease-state-change hover:bg-primary-hover">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg" class="text-label-lg">Pedir Decant</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Decant 4: Yara -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-subtle hover:border-outline-gold rounded p-gutter-md flex flex-col justify-between gap-gutter-md transition-colors duration-state-change ease-state-change">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Lattafa</span>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface-container">Yara Decant</h3>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary border border-outline-gold rounded px-2 py-0.5 shrink-0">5ml / 10ml</span>
+              </header>
+
+              <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-outline-subtle">
+                <div class="bg-surface border border-outline-subtle rounded p-gutter-sm flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">5 ml</span>
+                  <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface tabular-nums">$13.500</span>
+                </div>
+                <div class="bg-surface border border-outline-subtle rounded p-gutter-sm flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">10 ml</span>
+                  <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface tabular-nums">$24.000</span>
+                </div>
+              </div>
+
+              <footer class="pt-gutter-xs">
+                <a href="https://wa.me/5491100000000?text=Hola%2C%20quiero%20pedir%20un%20Decant%20de%20Lattafa%20Yara%20(5ml%20o%2010ml)." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm w-full bg-primary text-on-primary font-label px-gutter-md py-2.5 rounded transition-colors duration-state-change ease-state-change hover:bg-primary-hover">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg" class="text-label-lg">Pedir Decant</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pie de página (Footer) -->
+    <footer id="contacto" class="bg-surface-container-low border-t border-outline-subtle">
+      <div class="max-w-7xl mx-auto px-page-margin pt-gutter-xl pb-24">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl pb-gutter-xl border-b border-outline-subtle">
+          <!-- Marca -->
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-primary text-[20px]" aria-hidden="true">diamond</span>
+              <span data-design-text-token="title-lg" class="font-headline text-title-lg text-primary tracking-widest uppercase">AL-NOOR PERFUMES</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted max-w-prose">
+              Perfumería árabe importada de alta gama. Envíos asegurados a todo el país desde Buenos Aires, Argentina.
+            </p>
+          </div>
+
+          <!-- Enlaces rápidos -->
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Enlaces rápidos</span>
+            <nav aria-label="Enlaces del pie de página" class="flex flex-col gap-gutter-xs">
+              <a href="#catalogo" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted hover:text-primary transition-colors duration-state-change">Catálogo</a>
+              <a href="#familias" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted hover:text-primary transition-colors duration-state-change">Marcas y Familias</a>
+              <a href="#decants" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted hover:text-primary transition-colors duration-state-change">Decants 5ml / 10ml</a>
+              <a href="#contacto" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted hover:text-primary transition-colors duration-state-change">Contacto</a>
+            </nav>
+          </div>
+
+          <!-- Redes y Medios de Pago -->
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">moscowwstore</span>
+              <div class="flex items-center gap-gutter-md">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Al-Noor Perfumes" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container border border-outline-subtle text-primary hover:border-outline-gold transition-colors duration-state-change">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm5.25-2.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z"></path></svg>
+                </a>
+                <a href="https://wa.me/5491100000000" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de Al-Noor Perfumes" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container border border-outline-subtle text-primary hover:border-outline-gold transition-colors duration-state-change">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.76 14.12c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.14.1-1.84-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.38.79-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.48 1.53.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.07.13.07.73-.17 1.41Z"></path></svg>
+                </a>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Medios de pago aceptados</span>
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted border border-outline-subtle rounded px-2.5 py-1">Mercado Pago</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted border border-outline-subtle rounded px-2.5 py-1">Transferencia</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted border border-outline-subtle rounded px-2.5 py-1">Tarjetas</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">
+            © 2026 AL-NOOR PERFUMES. Todos los derechos reservados.
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">
+            Buenos Aires, Argentina
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/5491100000000?text=Hola%20Al-Noor%20Perfumes%2C%20necesito%20asesoramiento." target="_blank" rel="noopener noreferrer" aria-label="Chatear por WhatsApp" class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-primary text-on-primary flex items-center justify-center border border-outline-gold transition-transform duration-state-change ease-state-change hover:scale-105 hover:bg-primary-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-outline-gold">
+      <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.76 14.12c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.14.1-1.84-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.38.79-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.48 1.53.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.07.13.07.73-.17 1.41Z"></path></svg>
+    </a>
+
+  </div>
+
+  <script>
+    (function () {
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', function () {
+          const isHidden = mobileMenu.classList.contains('hidden');
+          mobileMenu.classList.toggle('hidden', !isHidden);
+          menuBtn.setAttribute('aria-expanded', String(isHidden));
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
